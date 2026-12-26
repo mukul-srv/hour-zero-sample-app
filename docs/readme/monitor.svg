@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="240" viewBox="0 0 1000 240">
+  <title>Halcyon Status release trace: warning at v0.9.0</title>
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      #scan {animation: readout 4s linear}
+      @keyframes readout {from {transform:translateX(-900px)} to {transform:translateX(0)}}
+    }
+  </style>
+  <defs>
+    <pattern id="grid" width="30" height="30" patternUnits="userSpaceOnUse"><path d="M30 0H0V30" fill="none" stroke="#214054"/></pattern>
+  </defs>
+  <rect width="1000" height="240" fill="#0b1c2a"/>
+  <rect width="1000" height="240" fill="url(#grid)"/>
+  <g font-family="monospace" fill="#ddf5ff">
+    <text x="49" y="53" font-size="26" letter-spacing="5">HALCYON / RELEASE TRACE</text>
+    <g text-anchor="middle" font-size="25">
+      <text x="180" y="211" fill="#ffd092">v0.9.0</text><text x="500" y="211">v1.0.0</text><text x="820" y="211">v1.1.0</text>
+    </g>
+  </g>
+  <path fill="none" stroke="#65d7eb" stroke-width="4" d="M48 129H285l15-26 20 55 17-29H637l14-25 22 54 15-29H952"/>
+  <path fill="#ffd092" d="M180 87l42 73h-84Z"/>
+  <path stroke="#281b10" stroke-width="7" d="M180 111v23m0 6v7"/>
+  <path stroke="#a1f4d9" stroke-width="4" fill="#0b1c2a" d="M478 107h44v44h-44ZM798 107h44v44h-44Z"/>
+  <path id="scan" stroke="#ddf5ff" opacity=".6" stroke-width="3" d="M951 76v98"/>
+</svg>

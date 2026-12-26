@@ -18,11 +18,11 @@ node test.mjs
 The diffs compare snapshots without changing your checkout. The Node.js smoke test reads **only the current checkout**.
 
 ```mermaid
-flowchart LR
+flowchart TD
   M[package.json] --> C{Versions match?}
   L[package-lock.json] --> C
-  C -->|Yes| P([ok])
-  C -->|No| F[Report mismatches · exit 1]
+  C --> P([Yes: ok])
+  C --> F["No: report mismatches<br/>and exit 1"]
   classDef file fill:#102838,color:#e0f7ff,stroke:#68c9ed
   classDef pass fill:#a1f4d9,color:#092735,stroke:#248e80
   classDef fail fill:#ffd092,color:#412407,stroke:#bc7625
